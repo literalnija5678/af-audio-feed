@@ -7,7 +7,7 @@
     <description>Fan-made, unofficial podcast feed for personal use only. Private audio feed of the America First livestream from Rumble with the pre-show filler removed.</description>
     <itunes:summary>Fan-made, unofficial podcast feed for personal use only. Private audio feed of the America First livestream from Rumble with the pre-show filler removed.</itunes:summary>
     <language>en-us</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:29:50 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 02:31:53 +0000</lastBuildDate>
     <itunes:author>Nick Fuentes</itunes:author>
     <itunes:explicit>true</itunes:explicit>
     <itunes:type>episodic</itunes:type>
@@ -16,6 +16,60 @@
     <image><url>https://literalnija5678.github.io/af-audio-feed/cover.png?v=4</url><title>America First with Nicholas J. Fuentes</title><link>https://rumble.com/c/nickjfuentes</link></image>
     <itunes:category text="News"/>
     <itunes:owner><itunes:name>Private feed</itunes:name></itunes:owner>
+    <item>
+      <title>FUENTES RALLY III</title>
+      <link>https://rumble.com/v7kbl3q-fuentes-rally-iii.html</link>
+      <guid isPermaLink="false">rumble-v7kbl3q</guid>
+      <pubDate>Tue, 22 Dec 2026 02:31:53 +0000</pubDate>
+      <description>Fuentes Rally III is a live rally recording featuring speeches by James Fishback and Nicholas J. Fuentes. Fishback opens with remarks on the America First movement, faith, immigration, foreign influence and the Epstein files, then introduces Nicholas J. Fuentes. Fuentes speaks about the 2026 midterms and the Iran war, the 2028 presidential race, bringing the Groyper movement from the internet into real life, and closes with reflections on faith and the movement.
+
+Chapters:
+00:00:00 Announcer introduces James Fishback
+00:02:08 Fishback: declaring himself a Groyper
+00:04:52 Fishback: Christ is King and abortion
+00:08:46 Fishback: mass migration and foreign influence
+00:15:39 Fishback: the Epstein files
+00:17:45 Fishback: his campaign and the movement's founder
+00:24:45 Introduction of Nicholas J. Fuentes
+00:29:50 Nicholas J. Fuentes takes the stage
+00:37:09 The 2026 midterms and the Iran war
+00:39:42 Looking ahead to 2028
+00:47:33 From the internet into real life
+00:53:47 What a 2028 candidate should be
+00:58:08 John McEntee and the plan
+01:01:15 Groypers and the right wing
+01:06:01 Closing: faith, truth and the Groyper Army
+
+Pre-stream silence and countdown removed so the episode starts at the rally opening. Watch on Rumble: https://rumble.com/v7kbl3q-fuentes-rally-iii.html</description>
+      <content:encoded><![CDATA[<p>Fuentes Rally III is a live rally recording featuring speeches by James Fishback and Nicholas J. Fuentes. Fishback opens with remarks on the America First movement, faith, immigration, foreign influence and the Epstein files, then introduces Nicholas J. Fuentes. Fuentes speaks about the 2026 midterms and the Iran war, the 2028 presidential race, bringing the Groyper movement from the internet into real life, and closes with reflections on faith and the movement.</p><p><b>Chapters</b><br/>00:00:00 Announcer introduces James Fishback<br/>00:02:08 Fishback: declaring himself a Groyper<br/>00:04:52 Fishback: Christ is King and abortion<br/>00:08:46 Fishback: mass migration and foreign influence<br/>00:15:39 Fishback: the Epstein files<br/>00:17:45 Fishback: his campaign and the movement's founder<br/>00:24:45 Introduction of Nicholas J. Fuentes<br/>00:29:50 Nicholas J. Fuentes takes the stage<br/>00:37:09 The 2026 midterms and the Iran war<br/>00:39:42 Looking ahead to 2028<br/>00:47:33 From the internet into real life<br/>00:53:47 What a 2028 candidate should be<br/>00:58:08 John McEntee and the plan<br/>01:01:15 Groypers and the right wing<br/>01:06:01 Closing: faith, truth and the Groyper Army</p><p>Pre-stream silence and countdown removed so the episode starts at the rally opening. <a href="https://rumble.com/v7kbl3q-fuentes-rally-iii.html">Watch on Rumble</a></p>]]></content:encoded>
+      <itunes:summary>Fuentes Rally III is a live rally recording featuring speeches by James Fishback and Nicholas J. Fuentes. Fishback opens with remarks on the America First movement, faith, immigration, foreign influence and the Epstein files, then introduces Nicholas J. Fuentes. Fuentes speaks about the 2026 midterms and the Iran war, the 2028 presidential race, bringing the Groyper movement from the internet into real life, and closes with reflections on faith and the movement.
+
+Chapters:
+00:00:00 Announcer introduces James Fishback
+00:02:08 Fishback: declaring himself a Groyper
+00:04:52 Fishback: Christ is King and abortion
+00:08:46 Fishback: mass migration and foreign influence
+00:15:39 Fishback: the Epstein files
+00:17:45 Fishback: his campaign and the movement's founder
+00:24:45 Introduction of Nicholas J. Fuentes
+00:29:50 Nicholas J. Fuentes takes the stage
+00:37:09 The 2026 midterms and the Iran war
+00:39:42 Looking ahead to 2028
+00:47:33 From the internet into real life
+00:53:47 What a 2028 candidate should be
+00:58:08 John McEntee and the plan
+01:01:15 Groypers and the right wing
+01:06:01 Closing: faith, truth and the Groyper Army
+
+Pre-stream silence and countdown removed so the episode starts at the rally opening. Watch on Rumble: https://rumble.com/v7kbl3q-fuentes-rally-iii.html</itunes:summary>
+      <itunes:subtitle>Fuentes Rally III is a live rally recording featuring speeches by James Fishback and Nicholas J. Fuentes. Fishback opens with remarks on the America First movement, faith, immigration, foreign influence and the Epstein files, then introduces...</itunes:subtitle>
+      <podcast:chapters url="https://literalnija5678.github.io/af-audio-feed/o5syD1QbTXu7StL3BAKBSKQv8fMDSrXx/chapters/ep-9003.json" type="application/json+chapters"/>
+      <itunes:author>Nick Fuentes</itunes:author>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>true</itunes:explicit>
+      <itunes:duration>4758</itunes:duration>
+      <enclosure url="https://literalnija5678.github.io/af-audio-feed/o5syD1QbTXu7StL3BAKBSKQv8fMDSrXx/america-first-ep-9003.m4a" length="58094698" type="audio/x-m4a"/>
+    </item>
     <item>
       <title>ICE AGENT CHARGED??? Pretti-Killer CHARGED By QUEER Prosecutor | America First Ep. 1794</title>
       <link>https://rumble.com/v7jzqmw-america-first-ep.-1794.html</link>
@@ -472,53 +526,6 @@ Pre-show filler removed so the episode starts at the intro theme. Watch on Rumbl
       <itunes:explicit>true</itunes:explicit>
       <itunes:duration>8708</itunes:duration>
       <enclosure url="https://literalnija5678.github.io/af-audio-feed/o5syD1QbTXu7StL3BAKBSKQv8fMDSrXx/america-first-ep-1786.m4a" length="99435088" type="audio/x-m4a"/>
-    </item>
-    <item>
-      <title>AI BREAKS ENCRYPTION??? Anthropic Develops INTERNET DESTROYING Capability | America First Ep. 1785</title>
-      <link>https://rumble.com/v7j6o88-america-first-ep.-1785.html</link>
-      <guid isPermaLink="false">rumble-v7j6o88</guid>
-      <pubDate>Tue, 01 Dec 2026 01:45:44 +0000</pubDate>
-      <description>Nicholas J. Fuentes discusses reports that an Anthropic research result could undermine encryption, and the wave of cyber incidents affecting government agencies and companies. He also covers a campus event in Washington, D.C. that was shut down amid a DSA protest, and argues the left is regaining strength ahead of 2028. The episode also includes the merch drop, an update on the Phoenix rally, and closes with Super Chats.
-
-Chapters:
-00:00:00 Intro theme
-00:01:23 Welcome and show preview
-00:12:55 Merch and America First Plus
-00:17:28 Phoenix rally update
-00:20:16 DSA shuts down campus event in D.C.
-00:30:54 The left is coming back
-00:42:05 Democrats, 2028 and executive power
-00:52:20 The 2028 fields in both parties
-01:03:52 Anthropic and the encryption claims
-01:11:30 Cyber disruptions and AI attacks
-01:16:22 Super chats
-
-Pre-show filler removed so the episode starts at the intro theme. Watch on Rumble: https://rumble.com/v7j6o88-america-first-ep.-1785.html</description>
-      <content:encoded><![CDATA[<p>Nicholas J. Fuentes discusses reports that an Anthropic research result could undermine encryption, and the wave of cyber incidents affecting government agencies and companies. He also covers a campus event in Washington, D.C. that was shut down amid a DSA protest, and argues the left is regaining strength ahead of 2028. The episode also includes the merch drop, an update on the Phoenix rally, and closes with Super Chats.</p><p><b>Chapters</b><br/>00:00:00 Intro theme<br/>00:01:23 Welcome and show preview<br/>00:12:55 Merch and America First Plus<br/>00:17:28 Phoenix rally update<br/>00:20:16 DSA shuts down campus event in D.C.<br/>00:30:54 The left is coming back<br/>00:42:05 Democrats, 2028 and executive power<br/>00:52:20 The 2028 fields in both parties<br/>01:03:52 Anthropic and the encryption claims<br/>01:11:30 Cyber disruptions and AI attacks<br/>01:16:22 Super chats</p><p>Pre-show filler removed so the episode starts at the intro theme. <a href="https://rumble.com/v7j6o88-america-first-ep.-1785.html">Watch on Rumble</a></p>]]></content:encoded>
-      <itunes:summary>Nicholas J. Fuentes discusses reports that an Anthropic research result could undermine encryption, and the wave of cyber incidents affecting government agencies and companies. He also covers a campus event in Washington, D.C. that was shut down amid a DSA protest, and argues the left is regaining strength ahead of 2028. The episode also includes the merch drop, an update on the Phoenix rally, and closes with Super Chats.
-
-Chapters:
-00:00:00 Intro theme
-00:01:23 Welcome and show preview
-00:12:55 Merch and America First Plus
-00:17:28 Phoenix rally update
-00:20:16 DSA shuts down campus event in D.C.
-00:30:54 The left is coming back
-00:42:05 Democrats, 2028 and executive power
-00:52:20 The 2028 fields in both parties
-01:03:52 Anthropic and the encryption claims
-01:11:30 Cyber disruptions and AI attacks
-01:16:22 Super chats
-
-Pre-show filler removed so the episode starts at the intro theme. Watch on Rumble: https://rumble.com/v7j6o88-america-first-ep.-1785.html</itunes:summary>
-      <itunes:subtitle>Nicholas J. Fuentes discusses reports that an Anthropic research result could undermine encryption, and the wave of cyber incidents affecting government agencies and companies. He also covers a campus event in Washington, D.C. that was shut down...</itunes:subtitle>
-      <podcast:chapters url="https://literalnija5678.github.io/af-audio-feed/o5syD1QbTXu7StL3BAKBSKQv8fMDSrXx/chapters/ep-1785.json" type="application/json+chapters"/>
-      <itunes:author>Nick Fuentes</itunes:author>
-      <itunes:episode>1785</itunes:episode>
-      <itunes:episodeType>full</itunes:episodeType>
-      <itunes:explicit>true</itunes:explicit>
-      <itunes:duration>9545</itunes:duration>
-      <enclosure url="https://literalnija5678.github.io/af-audio-feed/o5syD1QbTXu7StL3BAKBSKQv8fMDSrXx/america-first-ep-1785.m4a" length="102445876" type="audio/x-m4a"/>
     </item>
     <item>
       <title>TYLER ROBINSON GUILTY??? New Video Shows Robinson KILLING KIRK | America First Ep. 1714</title>
